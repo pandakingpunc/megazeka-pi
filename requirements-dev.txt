@@ -1,0 +1,9 @@
+# Yerel testler (pytest) ve Colab not defteri üretimi için (GPU gerektirmez)
+pytest>=8.0
+nbformat>=5.10
+# Yalnız scripts/veri_olcumu.py (tokenizer uzunluk ölçümü) için ek olarak:
+# transformers>=5.18.0
+# tokenizers
+# huggingface_hub
+# numpy
+# jinja2

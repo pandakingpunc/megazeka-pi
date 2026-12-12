@@ -1,0 +1,16 @@
+# Önce sisteminize uygun CUDA destekli PyTorch kurun: https://pytorch.org/get-started/locally/
+# Veri üretimi, doğrulama, puanlama ve CPU testleri için bu paketler gerekmez.
+# v1.0 Colab Pro NVIDIA L4'te transformers 5.18.0, peft 0.22.0 ve torch 2.14.1+cu130 ile eğitildi.
+transformers>=5.18.0
+peft>=0.22.0
+accelerate
+bitsandbytes>=0.46.0
+safetensors
+huggingface_hub
+# Linux'ta Qwen3.5'in doğrusal dikkat katmanlarını hızlandırır (isteğe bağlı):
+# flash-linear-attention
+#
+# Yeniden eğitim için ek paketler (training/train.py; Colab Pro L4'te kullanıldı):
+# unsloth==2026.12.8
+# trl==1.19.0
+# datasets

@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.cache/
+*.log
+models/
+data/*.jsonl
+!data/ornek.jsonl
+!data/gercek1.jsonl
+reports/tahminler/

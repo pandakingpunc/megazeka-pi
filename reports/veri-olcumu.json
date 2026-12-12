@@ -1,0 +1,386 @@
+{
+  "taban_tokenizer": "unsloth/Qwen3.5-4B",
+  "chat_template_ornek": "<|im_start|>user\nr = 7 cm, alan? (π = 3)<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nVerilenler: r = 7 cm, π = 3\nCevap: 147 cm²<|im_end|>\n",
+  "bolumler": {
+    "train": {
+      "ornek": 20000,
+      "benzersiz_anahtar": 14790,
+      "ara_esitlik": 63932,
+      "sha256": "7618d44eb4f59d0034e1dcc716be80e0d17a99ce8387a775ccaccd4bd263753e",
+      "dosya_bayt": 12351177,
+      "token_toplam": {
+        "en_az": 86,
+        "medyan": 186.0,
+        "ortalama": 182.8,
+        "p95": 233.0,
+        "p99": 252.0,
+        "en_cok": 281
+      },
+      "token_asistan": {
+        "en_az": 61,
+        "medyan": 135.0,
+        "ortalama": 132.1,
+        "p95": 176.0,
+        "p99": 193.0,
+        "en_cok": 206
+      },
+      "pi": {
+        "3,14": 7000,
+        "3": 9000,
+        "yok": 3000,
+        "22/7": 1000
+      },
+      "turler": {
+        "halka_alani": 1400,
+        "yay_uzunlugu": 1400,
+        "dilim_cevresi": 1200,
+        "dilim_alani": 1400,
+        "ters_cevre": 1000,
+        "yarim_ceyrek_alan": 1200,
+        "sozel_dilim_pizza": 1200,
+        "sozel_saat": 1200,
+        "sozel_tekerlek_yol": 1400,
+        "sozel_cit": 1200,
+        "sozel_alan_farki": 1200,
+        "alan": 1000,
+        "cevre": 1000,
+        "sozel_tekerlek_tur": 1200,
+        "cap_yaricap": 800,
+        "yarim_ceyrek_cevre": 1200,
+        "ters_alan": 1000
+      }
+    },
+    "val": {
+      "ornek": 500,
+      "benzersiz_anahtar": 500,
+      "ara_esitlik": 1602,
+      "sha256": "a61b71e7f1568696922392ad6011adc84625bfa2e22953cd8f431c369d967eee",
+      "dosya_bayt": 306255,
+      "token_toplam": {
+        "en_az": 99,
+        "medyan": 187.0,
+        "ortalama": 182.2,
+        "p95": 231.0,
+        "p99": 250.0,
+        "en_cok": 264
+      },
+      "token_asistan": {
+        "en_az": 61,
+        "medyan": 136.0,
+        "ortalama": 132.2,
+        "p95": 175.0,
+        "p99": 190.01,
+        "en_cok": 198
+      },
+      "pi": {
+        "3,14": 171,
+        "22/7": 29,
+        "3": 229,
+        "yok": 71
+      },
+      "turler": {
+        "sozel_cit": 30,
+        "alan": 25,
+        "yay_uzunlugu": 35,
+        "sozel_dilim_pizza": 30,
+        "sozel_alan_farki": 30,
+        "halka_alani": 35,
+        "yarim_ceyrek_alan": 30,
+        "ters_cevre": 25,
+        "sozel_tekerlek_yol": 35,
+        "sozel_saat": 30,
+        "sozel_tekerlek_tur": 30,
+        "yarim_ceyrek_cevre": 30,
+        "dilim_cevresi": 30,
+        "ters_alan": 25,
+        "cap_yaricap": 20,
+        "cevre": 25,
+        "dilim_alani": 35
+      }
+    },
+    "test": {
+      "ornek": 1000,
+      "benzersiz_anahtar": 1000,
+      "ara_esitlik": 3160,
+      "sha256": "607db09a6b2abd88f257caac4ca808145ecef113b4978e9430fa637c222f388c",
+      "dosya_bayt": 615508,
+      "token_toplam": {
+        "en_az": 98,
+        "medyan": 185.0,
+        "ortalama": 182.2,
+        "p95": 231.0,
+        "p99": 250.0,
+        "en_cok": 262
+      },
+      "token_asistan": {
+        "en_az": 63,
+        "medyan": 134.0,
+        "ortalama": 131.1,
+        "p95": 175.0,
+        "p99": 187.0,
+        "en_cok": 202
+      },
+      "pi": {
+        "3": 454,
+        "yok": 146,
+        "3,14": 346,
+        "22/7": 54
+      },
+      "turler": {
+        "yarim_ceyrek_alan": 60,
+        "halka_alani": 70,
+        "sozel_tekerlek_tur": 60,
+        "alan": 50,
+        "cap_yaricap": 40,
+        "ters_alan": 50,
+        "yay_uzunlugu": 70,
+        "dilim_alani": 70,
+        "sozel_saat": 60,
+        "sozel_dilim_pizza": 60,
+        "ters_cevre": 50,
+        "yarim_ceyrek_cevre": 60,
+        "sozel_alan_farki": 60,
+        "sozel_cit": 60,
+        "cevre": 50,
+        "dilim_cevresi": 60,
+        "sozel_tekerlek_yol": 70
+      }
+    }
+  },
+  "tur_x_pi_train": {
+    "cap_yaricap": {
+      "3": 360,
+      "3,14": 280,
+      "22/7": 40,
+      "yok": 120
+    },
+    "cevre": {
+      "3": 450,
+      "3,14": 350,
+      "22/7": 50,
+      "yok": 150
+    },
+    "alan": {
+      "3": 450,
+      "3,14": 350,
+      "22/7": 50,
+      "yok": 150
+    },
+    "ters_cevre": {
+      "3": 450,
+      "3,14": 350,
+      "22/7": 50,
+      "yok": 150
+    },
+    "ters_alan": {
+      "3": 450,
+      "3,14": 350,
+      "22/7": 50,
+      "yok": 150
+    },
+    "dilim_alani": {
+      "3": 630,
+      "3,14": 490,
+      "22/7": 70,
+      "yok": 210
+    },
+    "yay_uzunlugu": {
+      "3": 630,
+      "3,14": 490,
+      "22/7": 70,
+      "yok": 210
+    },
+    "dilim_cevresi": {
+      "3": 540,
+      "3,14": 420,
+      "22/7": 60,
+      "yok": 180
+    },
+    "halka_alani": {
+      "3": 630,
+      "3,14": 490,
+      "22/7": 70,
+      "yok": 210
+    },
+    "yarim_ceyrek_alan": {
+      "3": 540,
+      "3,14": 420,
+      "22/7": 60,
+      "yok": 180
+    },
+    "yarim_ceyrek_cevre": {
+      "3": 540,
+      "3,14": 420,
+      "22/7": 60,
+      "yok": 180
+    },
+    "sozel_tekerlek_yol": {
+      "3": 630,
+      "3,14": 490,
+      "22/7": 70,
+      "yok": 210
+    },
+    "sozel_tekerlek_tur": {
+      "3": 540,
+      "3,14": 420,
+      "22/7": 60,
+      "yok": 180
+    },
+    "sozel_dilim_pizza": {
+      "3": 540,
+      "3,14": 420,
+      "22/7": 60,
+      "yok": 180
+    },
+    "sozel_cit": {
+      "3": 540,
+      "3,14": 420,
+      "22/7": 60,
+      "yok": 180
+    },
+    "sozel_saat": {
+      "3": 540,
+      "3,14": 420,
+      "22/7": 60,
+      "yok": 180
+    },
+    "sozel_alan_farki": {
+      "3": 540,
+      "3,14": 420,
+      "22/7": 60,
+      "yok": 180
+    }
+  },
+  "yaricap_dagilimi_train": {
+    "toplam_deger": 22600,
+    "tam_1_30": 15165,
+    "tam_31_60": 2295,
+    "ondalik": 5140
+  },
+  "rastgele_12": [
+    {
+      "id": "train-03904",
+      "kind": "yarim_ceyrek_alan",
+      "pi": "3,14",
+      "answer": "1413",
+      "birim": "cm²",
+      "soru": "Bir yarım dairenin yarıçapı 30 cm'dir. Alanı kaç cm² bulunur? (π yerine 3,14 alınız)",
+      "cozum": "Verilenler: r = 30 cm, π = 3,14\nİstenen: yarım dairenin alanı\nFormül: Alan = (π · r²) ÷ 2\nYerine koyma: Alan = (3,14 · 30²) ÷ 2\n30² = 900\n900 ÷ 2 = 450\n450 · 3,14 = 1413\nCevap: 1413 cm²"
+    },
+    {
+      "id": "train-10469",
+      "kind": "yarim_ceyrek_alan",
+      "pi": "3,14",
+      "answer": "12,56",
+      "birim": "cm²",
+      "soru": "Yarıçap uzunluğu 4 cm olan bir çeyrek daire şeklindeki kartonun alanı kaç cm² olur? π yerine 3,14 kullanın.",
+      "cozum": "Verilenler: r = 4 cm, π = 3,14\nİstenen: çeyrek dairenin alanı\nFormül: Alan = (π · r²) ÷ 4\nYerine koyma: Alan = (3,14 · 4²) ÷ 4\n4² = 16\n16 ÷ 4 = 4\n4 · 3,14 = 12,56\nCevap: 12,56 cm²"
+    },
+    {
+      "id": "train-16467",
+      "kind": "dilim_cevresi",
+      "pi": "3,14",
+      "answer": "241,28",
+      "birim": "cm",
+      "soru": "Yarıçapı 39 cm ve merkez açısı 240° olan daire diliminin çevresi kaç cm'dir? π = 3,14 alınız.",
+      "cozum": "Verilenler: r = 39 cm, α = 240°, π = 3,14\nİstenen: daire diliminin çevresi\nFormül: Ç = (α / 360) · 2 · π · r + 2 · r\nYerine koyma: Ç = (240 / 360) · 2 · 3,14 · 39 + 2 · 39\n240 / 360 = 2/3\n2 · 39 = 78\n(2/3) · 78 = 52\n52 · 3,14 = 163,28\n163,28 + 78 = 241,28\nCevap: 241,28 cm"
+    },
+    {
+      "id": "train-16772",
+      "kind": "cevre",
+      "pi": "3",
+      "answer": "180",
+      "birim": "cm",
+      "soru": "Bir yuvarlak tepsinin yarıçapı 30 cm'dir. Çevresi kaç cm bulunur? π = 3 alınız.",
+      "cozum": "Verilenler: r = 30 cm, π = 3\nİstenen: çemberin çevresi\nFormül: Ç = 2 · π · r\nYerine koyma: Ç = 2 · 3 · 30\n2 · 30 = 60\n3 · 60 = 180\nCevap: 180 cm"
+    },
+    {
+      "id": "train-03364",
+      "kind": "sozel_cit",
+      "pi": "3",
+      "answer": "36",
+      "birim": "m",
+      "soru": "Yarıçapı 1,2 m olan yuvarlak havuzun çevresi 5 kat şerit ile sarılacaktır. En az kaç m şerit kullanılmalıdır? pi = 3 alınız.",
+      "cozum": "Verilenler: r = 1,2 m, sıra sayısı = 5, π = 3\nİstenen: gereken toplam çit uzunluğu\nFormül: Ç = 2 · π · r ve Uzunluk = Ç · sıra\nYerine koyma: Ç = 2 · 3 · 1,2\n2 · 1,2 = 2,4\n3 · 2,4 = 7,2\n7,2 · 5 = 36\nCevap: 36 m"
+    },
+    {
+      "id": "train-07317",
+      "kind": "dilim_cevresi",
+      "pi": "3,14",
+      "answer": "22,848",
+      "birim": "cm",
+      "soru": "Kanka şunu yapamadım, merkez açısı 90°, yarıçapı 6,4 cm olan bir daire diliminin çevre uzunluğu kaç cm olur? (π = 3,14)",
+      "cozum": "Verilenler: r = 6,4 cm, α = 90°, π = 3,14\nİstenen: daire diliminin çevresi\nFormül: Ç = (α / 360) · 2 · π · r + 2 · r\nYerine koyma: Ç = (90 / 360) · 2 · 3,14 · 6,4 + 2 · 6,4\n90 / 360 = 1/4\n2 · 6,4 = 12,8\n(1/4) · 12,8 = 3,2\n3,2 · 3,14 = 10,048\n10,048 + 12,8 = 22,848\nCevap: 22,848 cm"
+    },
+    {
+      "id": "train-19695",
+      "kind": "cap_yaricap",
+      "pi": null,
+      "answer": "3,5",
+      "birim": "cm",
+      "soru": "d = 7 cm, yarıçap kaç?",
+      "cozum": "Verilenler: d = 7 cm\nİstenen: çemberin yarıçapı\nFormül: r = d ÷ 2\nYerine koyma: r = 7 ÷ 2\n7 ÷ 2 = 3,5\nCevap: 3,5 cm"
+    },
+    {
+      "id": "train-18238",
+      "kind": "sozel_tekerlek_yol",
+      "pi": "3",
+      "answer": "13800",
+      "birim": "cm",
+      "soru": "tekerlek d = 46 cm, 100 tur, alınan yol? π=3",
+      "cozum": "Verilenler: d = 46 cm, tur sayısı = 100, π = 3\nİstenen: tekerleğin aldığı toplam yol\nFormül: Ç = π · d ve Yol = Ç · tur\nYerine koyma: Ç = 3 · 46\n3 · 46 = 138\n138 · 100 = 13800\nCevap: 13800 cm"
+    },
+    {
+      "id": "train-13783",
+      "kind": "yarim_ceyrek_cevre",
+      "pi": "3,14",
+      "answer": "3,57",
+      "birim": "cm",
+      "soru": "r = 1 cm, çeyrek daire çevresi? π = 3,14",
+      "cozum": "Verilenler: r = 1 cm, π = 3,14\nİstenen: çeyrek dairenin çevresi\nFormül: Ç = (2 · π · r) ÷ 4 + 2 · r\nYerine koyma: Ç = (2 · 3,14 · 1) ÷ 4 + 2 · 1\n2 · 1 = 2\n2 ÷ 4 = 0,5\n0,5 · 3,14 = 1,57\n1,57 + 2 = 3,57\nCevap: 3,57 cm"
+    },
+    {
+      "id": "train-18762",
+      "kind": "sozel_tekerlek_tur",
+      "pi": "3,14",
+      "answer": "8",
+      "birim": "tur",
+      "soru": "π ≈ 3,14 kabul ederek, 301,44 cm uzunluğundaki bir yolda yarıçapı 6 cm olan oyuncak araba tekerleği kaç tur döner?",
+      "cozum": "Verilenler: r = 6 cm, yol = 301,44 cm, π = 3,14\nİstenen: tekerleğin attığı tur sayısı\nFormül: Ç = 2 · π · r ve Tur = Yol ÷ Ç\nYerine koyma: Ç = 2 · 3,14 · 6\n2 · 6 = 12\n3,14 · 12 = 37,68\nYerine koyma: Tur = 301,44 ÷ 37,68\n301,44 ÷ 37,68 = 8\nCevap: 8 tur"
+    },
+    {
+      "id": "train-17951",
+      "kind": "sozel_cit",
+      "pi": "3,14",
+      "answer": "175,84",
+      "birim": "m",
+      "soru": "Yarıçapı 14 m olan dairesel çocuk parkının etrafına 2 sıra şerit çekilecektir. Toplam kaç m şerit gerekir? (π yerine 3,14 alınız)",
+      "cozum": "Verilenler: r = 14 m, sıra sayısı = 2, π = 3,14\nİstenen: gereken toplam çit uzunluğu\nFormül: Ç = 2 · π · r ve Uzunluk = Ç · sıra\nYerine koyma: Ç = 2 · 3,14 · 14\n2 · 14 = 28\n3,14 · 28 = 87,92\n87,92 · 2 = 175,84\nCevap: 175,84 m"
+    },
+    {
+      "id": "train-16086",
+      "kind": "halka_alani",
+      "pi": "3,14",
+      "answer": "15,7",
+      "birim": "m²",
+      "soru": "Eş merkezli iki çemberin yarıçapları 3 m ve 2 m'dir. (π ≈ 3,14) arada kalan halkanın alanı kaç m² olur?",
+      "cozum": "Verilenler: R = 3 m, r = 2 m, π = 3,14\nİstenen: daire halkasının alanı\nFormül: Alan = π · (R² − r²)\nYerine koyma: Alan = 3,14 · (3² − 2²)\n3² = 9\n2² = 4\n9 − 4 = 5\n3,14 · 5 = 15,7\nCevap: 15,7 m²"
+    }
+  ],
+  "genel_token_toplam": {
+    "en_az": 86,
+    "medyan": 186.0,
+    "ortalama": 182.8,
+    "p95": 233.0,
+    "p99": 252.0,
+    "en_cok": 281
+  },
+  "genel_token_asistan": {
+    "en_az": 61,
+    "medyan": 135.0,
+    "ortalama": 132.1,
+    "p95": 176.0,
+    "p99": 193.0,
+    "en_cok": 206
+  }
+}

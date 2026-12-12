@@ -1,0 +1,5 @@
+{"tip": "baslangic", "tarih": "2026-12-12T12:16:28", "ad": "pilot-q35-4b", "ornek_sayisi_egitim": 20000, "ornek_sayisi_val": 16, "batch_size": 8, "gradient_accumulation": 2, "efektif_batch": 16, "epoch": 2, "max_steps": 20, "toplam_optimizer_adimi": 20, "warmup_steps": 5, "surumler": {"unsloth": "2026.12.8", "trl": "1.19.0", "transformers": "5.18.0"}}
+{"adim": 10, "epoch": 0.008, "loss": 0.48597187995910646, "eval_loss": null, "lr": 0.00014666666666666666, "grad_norm": 0.6186474561691284}
+{"adim": 10, "epoch": 0.008, "loss": null, "eval_loss": 0.11819364130496979, "lr": null, "grad_norm": null}
+{"adim": 20, "epoch": 0.016, "loss": 0.04356003105640412, "eval_loss": null, "lr": 1.3333333333333333e-05, "grad_norm": 0.3124975562095642}
+{"adim": 20, "epoch": 0.016, "loss": null, "eval_loss": 0.05289715528488159, "lr": null, "grad_norm": null}

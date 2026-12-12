@@ -1,0 +1,23 @@
+{
+  "taban": "unsloth/Qwen3.5-4B",
+  "train": "data/train.jsonl",
+  "val": "data/val.jsonl",
+  "max_seq_length": 512,
+  "epochs": 2,
+  "batch_size": 8,
+  "gradient_accumulation": 2,
+  "learning_rate": 0.0002,
+  "warmup_steps": 50,
+  "scheduler": "linear",
+  "weight_decay": 0.001,
+  "rank": 16,
+  "alpha": 32,
+  "dropout": 0.0,
+  "eval_steps": 250,
+  "save_steps": 125,
+  "seed": 42,
+  "trl_surumu": null,
+  "yukleyici": "FastLanguageModel",
+  "response_part": "<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "not": "Megazeka-Pi v1 (Qwen3.5-4B, Colab Pro L4, bf16). max_seq_length=512 (21.500 ornekte olculen en uzun=281 token). 20.000 egitim ornegi, efektif batch 16 -> 2 epoch = 2500 adim. Cikarimda enable_thinking=False."
+}
